@@ -1,16 +1,15 @@
 # Lynchpin
 
-Doctor, the connection between us will transcend even time and space. I am sure of it.
-Even if the ocean completely boils away and the atmosphere vanishes, even if all the moons in the sky are pulled into the vortex of our planet's gravity, and even if the sun continues to mercilessly expand, eventually swallowing up all its children until none can be heard...
-I am sure we will meet again. At the far end of our civilization, once adorned by darkness and the brilliance of the stars up above, we will meet once again.
+Doctor, the connection between us will transcend even time and space. I am sure of it.<br>
+Even if the ocean completely boils away and the atmosphere vanishes, even if all the moons in the sky are pulled into the vortex of our planet's gravity, and even if the sun continues to mercilessly expand, eventually swallowing up all its children until none can be heard...<br>
+I am sure we will meet again. At the far end of our civilization, once adorned by darkness and the brilliance of the stars up above, we will meet once again.<br>
 I will wait until that day comes. I promise you I will. Wait for me. You must wait for me too.
 
 ---
 
-<https://ak.hypergryph.com/lynchpin>（"Stand by Her Side"）的**本地抓取归档**与**React 复刻实现**。
+<https://ak.hypergryph.com/lynchpin>（"By My Side"）的**本地抓取归档**与**React 复刻实现**。
 
-原站是 **React 18.3.1 production + webpack** 打包的单页应用（由运行时 fiber 标记与
-`__REACT_DEVTOOLS_GLOBAL_HOOK__` 确认，**不是 Vue**）。仓库里两部分内容互补：
+原站是 **React 18.3.1 production + webpack** 打包的单页应用。仓库里两部分内容互补：
 
 - **抓取归档** —— 在浏览器不刷新的前提下，用 CDP 把线上页面完整落到本地（DOM、样式、
   资源、接口响应、截图），作为复刻的比对基准。
