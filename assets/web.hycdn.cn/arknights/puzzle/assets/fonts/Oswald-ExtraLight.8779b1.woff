@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error>
+  <Code>NoSuchKey</Code>
+  <Message>The specified key does not exist.</Message>
+  <RequestId>6AAA79EEC01F5E36326B0D76</RequestId>
+  <HostId>web.hycdn.cn</HostId>
+  <Key>arknights/puzzle/assets/fonts/Oswald-ExtraLight.8779b1.woff</Key>
+  <EC>0026-00000001</EC>
+  <RecommendDoc>https://api.aliyun.com/troubleshoot?q=0026-00000001</RecommendDoc>
+</Error>

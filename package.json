@@ -1,0 +1,20 @@
+{
+  "name": "lynchpin",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ak.hypergryph.com/lynchpin 的本地抓取与 React 复刻（pnpm workspace）",
+  "type": "module",
+  "packageManager": "pnpm@11.22.0",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @lynchpin/web dev",
+    "build": "pnpm --filter @lynchpin/web build",
+    "preview": "pnpm --filter @lynchpin/web preview",
+    "test": "pnpm --filter @lynchpin/web test",
+    "typecheck": "pnpm --filter @lynchpin/web typecheck",
+    "lint": "pnpm --filter @lynchpin/web lint",
+    "clean": "rm -rf app/node_modules app/dist node_modules"
+  }
+}

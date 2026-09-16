@@ -1,0 +1,29 @@
+# pnpm workspace 定义。
+#
+# 目前只有一个 package（app），用 catalog 统一管理版本：
+# 之后再加 packages 时直接写 "react": "catalog:" 即可，避免各处版本漂移。
+packages:
+  - app
+
+# 依赖版本的单一来源。app/package.json 里用 "catalog:" 引用这些条目。
+catalog:
+  # —— 运行时 ——
+  react: ^19.3.0
+  react-dom: ^19.3.0
+
+  # —— 构建 / 工具链 ——
+  vite: ^8.3.0
+  typescript: ^5.9.3
+  tailwindcss: ^4.3.3
+
+  # —— 类型 ——
+  '@types/node': ^22.20.2
+  '@types/react': ^19.2.2
+  '@types/react-dom': ^19.2.2
+
+  # —— Vite / React 插件 ——
+  '@vitejs/plugin-react': ^6.1.1
+  '@tailwindcss/vite': ^4.3.3
+
+  # React Compiler：@vitejs/plugin-react 6 走 oxc，不需要 babel 插件
+  oxc-transform-react: ^0.145.0

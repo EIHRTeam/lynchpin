@@ -1,0 +1,76 @@
+/* 加载页 (C3C9Bl / fbcMXS / MnIXwn / rus9lc) */
+
+.loading {
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+
+/* 110vmin 的加载环，居中；旋转 90° 让描边起点在正上方。
+   描边扫描由 .drawNow 提供（1600ms easeOutCubic，无延迟）。 */
+.loadingCycle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(var(--vmin, 1vmin) * 110);
+  height: calc(var(--vmin, 1vmin) * 110);
+  margin-top: calc(var(--vmin, 1vmin) * -55);
+  margin-left: calc(var(--vmin, 1vmin) * -55);
+  transform: rotate(90deg);
+}
+
+/* 竖向进度槽：100vmin 高、3vmin 宽。
+   原站在 1600ms 时把它淡入（200ms linear）。 */
+.loadingProgress {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(var(--vmin, 1vmin) * 3);
+  height: calc(var(--vmin, 1vmin) * 100);
+  margin-top: calc(var(--vmin, 1vmin) * -50);
+  margin-left: calc(var(--vmin, 1vmin) * -1.5);
+  background-color: var(--color-hairline);
+  opacity: 0;
+  transform: rotate(90deg);
+  transform-origin: 50% 50%;
+  transition: opacity 200ms linear;
+}
+
+/* 填充条：由底部向上生长，scaleY 由计数补间驱动 */
+.loadingProgressBar {
+  height: 100%;
+  width: 100%;
+  background-color: #fff;
+  transform: scaleY(0);
+  transform-origin: 50% 100%;
+}
+
+/* 百分比文字：沿进度槽滑动（bottom 由补间驱动），随后旋转回水平方向。
+   原站在 1800ms 时淡入（200ms linear）。 */
+.loadingProgressCount {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  display: block;
+  width: calc(var(--vmin, 1vmin) * 9);
+  height: calc(var(--vmin, 1vmin) * 4.5);
+  transform: translate(10%, 50%) rotate(-90deg);
+  transform-origin: 0 0;
+  color: #fff;
+  font-family: var(--font-acumin);
+  font-size: calc(var(--vmin, 1vmin) * 4);
+  text-align: center;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 200ms linear;
+}
+
+/* 仅供读屏：把"正在连接"暴露给辅助技术 */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

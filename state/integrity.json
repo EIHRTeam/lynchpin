@@ -1,0 +1,938 @@
+{
+  "capturedAt": "2026-09-16T11:20:27.194Z",
+  "note": "纳入版本控制的文件的完整性清单（SHA-256），用于核对内容是否被改动。清单本身不列入（自引用无意义）。未纳入：_work/（抓取中间产物，含原始凭据）、site/（离线网页快照）、screenshots/ 与 app/screenshots/（截图）、node_modules/、dist/。",
+  "fileCount": 186,
+  "totalBytes": 8548402,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 762,
+      "sha256": "d50882974f9f3e0b47d9b5cf434a42b6ef23edccf6638df9c2fe4ba7b5450fe0"
+    },
+    {
+      "path": "app/index.html",
+      "bytes": 1431,
+      "sha256": "491311f819f34fbbf0e583e91ff326314799623ae90af5d278e52d11fa3705fc"
+    },
+    {
+      "path": "app/package.json",
+      "bytes": 858,
+      "sha256": "eab01fc50c1848812b3206042f8c71be863a0a58e76fb8f201b42059746ab301"
+    },
+    {
+      "path": "app/public/assets/audio/noise.mp3",
+      "bytes": 933506,
+      "sha256": "6a7cf85c99e49fa2b4cf84b35f61e232ccb0dc570c938c70bca8dd4fbe806771"
+    },
+    {
+      "path": "app/public/assets/fonts/AcuminPro-Bold.woff",
+      "bytes": 36556,
+      "sha256": "d4b48a6ed761004b0a905a463a5ae188457a4af3b730e57a34884424c63d4ce3"
+    },
+    {
+      "path": "app/public/assets/fonts/AcuminPro-Bold.woff2",
+      "bytes": 10296,
+      "sha256": "f53ced196673645367d6106e54d01067e8a554e2816e553f53ae9bda705aea9f"
+    },
+    {
+      "path": "app/public/assets/fonts/AcuminPro-Regular.woff",
+      "bytes": 37120,
+      "sha256": "240c67b0eae8c77d96be0f515f5a7bdf9beb3236f26c474444e729ec7880f53b"
+    },
+    {
+      "path": "app/public/assets/fonts/AcuminPro-Regular.woff2",
+      "bytes": 10484,
+      "sha256": "e170b483eeab126f6a60255bab9cd8fc40e13cf8d6bff9675260286e0d46aff2"
+    },
+    {
+      "path": "app/public/assets/fonts/Oswald-ExtraLight.woff",
+      "bytes": 28012,
+      "sha256": "50589f10be9dd5d9a449fd863ed0672c595090fa0043273e09b73f67b3a969da"
+    },
+    {
+      "path": "app/public/assets/fonts/Oswald-ExtraLight.woff2",
+      "bytes": 12584,
+      "sha256": "b125d8a8b5de9163fdb2cea96994c47b9419e60494481a813b85dbe9fafc4103"
+    },
+    {
+      "path": "app/public/assets/fonts/SourceHanSerifCN-Light.woff",
+      "bytes": 153928,
+      "sha256": "a6bab789da498558986df18e60b50596d254485a38b6831b406fafbdd22e1a46"
+    },
+    {
+      "path": "app/public/assets/fonts/SourceHanSerifCN-Light.woff2",
+      "bytes": 64152,
+      "sha256": "a9e7860806c6613795f57005a60c7a6ece674eb57c334fffa5f5bfb5220e43df"
+    },
+    {
+      "path": "app/public/assets/img/icon-logout.png",
+      "bytes": 328,
+      "sha256": "6151d618b7f5f378dd72698c566f2e77db8e7753b2fba3e4c6d950c0e2a87454"
+    },
+    {
+      "path": "app/public/assets/img/icon-switch.png",
+      "bytes": 3040,
+      "sha256": "54624db8ede7d7377e7727ee04be77e6284dc037ced7003bc67013fb9d6992e1"
+    },
+    {
+      "path": "app/README.md",
+      "bytes": 9057,
+      "sha256": "712f0222da8aecaec72bb1ecf8e65d4bafa1d816dab48cb40e53e430bbe0f6a6"
+    },
+    {
+      "path": "app/src/App.tsx",
+      "bytes": 3728,
+      "sha256": "acfdf16d992a34fa3bad6c12ebbb9d8067e599b6b0dda1d23ce3da3a99b67f65"
+    },
+    {
+      "path": "app/src/components/Account/AccountContext.tsx",
+      "bytes": 4335,
+      "sha256": "a80cce56838369316c29eb26e71653806b150fc3f5f3677395f7688c55d395cf"
+    },
+    {
+      "path": "app/src/components/Audio/LoopAudio.tsx",
+      "bytes": 1817,
+      "sha256": "53eb6bdaea26e41b3459f2d8b3dbea58c0e26e3c3d706370361cad7b05ec307e"
+    },
+    {
+      "path": "app/src/components/Quest/answer.css",
+      "bytes": 1364,
+      "sha256": "835ddf55f1bab2d6ee735754fee60b3e066b5e44160596661eaaeaee52a2e744"
+    },
+    {
+      "path": "app/src/components/Quest/AnswerButton.tsx",
+      "bytes": 1489,
+      "sha256": "2e2cc494560abb7acc65c079f77e498f2db7c63faf0dbc7b0f1a2938655389db"
+    },
+    {
+      "path": "app/src/components/Quest/dialogue.css",
+      "bytes": 1729,
+      "sha256": "d22e07495e1b95f36fe129b17270bdc8ff06f44140afa7a343687f158a029daa"
+    },
+    {
+      "path": "app/src/components/Quest/GuidePanel.tsx",
+      "bytes": 5343,
+      "sha256": "d460d5feacef7c371124adaeebd527253e0e41e24d82bd4a6f2accf521737b47"
+    },
+    {
+      "path": "app/src/components/Quest/quest.css",
+      "bytes": 6279,
+      "sha256": "19655f3b98d07e22d324cfee1ff3f6aafa8b8dbfa377188185f52fc9cd5052f1"
+    },
+    {
+      "path": "app/src/components/Quest/QuestBackground.tsx",
+      "bytes": 2113,
+      "sha256": "24a6ac3c7db73a50231647f62b5f5e6f161083077100cf4e3b17220ddc767f28"
+    },
+    {
+      "path": "app/src/components/Quest/QuestDial.tsx",
+      "bytes": 2888,
+      "sha256": "b10d1d9b66ac2d1661ecebae54efaf7290a3f8a3c3f8ba7d21c43c8a9fbc11c2"
+    },
+    {
+      "path": "app/src/components/Quest/QuestHeader.tsx",
+      "bytes": 2151,
+      "sha256": "f4c5898afc1267cbbd84745275e49545df73b1f9aba6f4eff7029498b70c415d"
+    },
+    {
+      "path": "app/src/components/Quest/QuestionPanel.tsx",
+      "bytes": 2523,
+      "sha256": "14edc5600c0faa05badad7bd087ca8896b0285b5d729b1283e6591432fc1e930"
+    },
+    {
+      "path": "app/src/components/Quest/QuestPage.tsx",
+      "bytes": 2768,
+      "sha256": "a72cfb76658b079edb4de856ff01f50e628760312a6c8b4f1f8a64bcaa5ec124"
+    },
+    {
+      "path": "app/src/components/Quest/result.css",
+      "bytes": 2849,
+      "sha256": "ab7c0c14eec020aa694c154a8afbb8a58ba7dc862844ef1dbfc05f5547f7bf01"
+    },
+    {
+      "path": "app/src/components/Quest/splash.css",
+      "bytes": 2035,
+      "sha256": "9f05762f9b5b74976a14632f332a953c2051fd51d4338fd79c809bdd257a1d2b"
+    },
+    {
+      "path": "app/src/components/Quest/Splash.tsx",
+      "bytes": 3532,
+      "sha256": "926b32ef6c1a7d6c04869d8c2be9c07b9676f0eaa903ace9ed8eccd9b995f861"
+    },
+    {
+      "path": "app/src/components/Quest/typewriter.css",
+      "bytes": 865,
+      "sha256": "23a93b0ceb9a251b7a2cb351eb15f51c53618cd4cc870c10a363c10249adec5c"
+    },
+    {
+      "path": "app/src/components/Quest/Typewriter.tsx",
+      "bytes": 4857,
+      "sha256": "663817d94c527a185f655c132cd991d7e42c182ded92627c3094850072ae7c3f"
+    },
+    {
+      "path": "app/src/data/lynchpin-api.json",
+      "bytes": 8502,
+      "sha256": "1ffdf8608ed68a3b45c9837a9c884692b5892f73faa9013e427180b01e39c2c5"
+    },
+    {
+      "path": "app/src/lib/api.ts",
+      "bytes": 5612,
+      "sha256": "2acf7dd5abc167d96f9aa2829da7b7ebe9f833ec4fdfa7a738dd74d169a3e9ad"
+    },
+    {
+      "path": "app/src/lib/derive.ts",
+      "bytes": 6279,
+      "sha256": "f0a59de0ec239f01429268508fba606e7e2eb17ea91e5dbfd6883e474a87bdee"
+    },
+    {
+      "path": "app/src/lib/store.ts",
+      "bytes": 6359,
+      "sha256": "55f890c7d1472e5aa9f052dc3321ae53dd58e463040fcf5d68adb60c1357ec1d"
+    },
+    {
+      "path": "app/src/lib/toast.css",
+      "bytes": 524,
+      "sha256": "ba27b167e24c6c1c731cf2640e9397c6a25c1b3e42446791f19dff926f551f11"
+    },
+    {
+      "path": "app/src/lib/toast.ts",
+      "bytes": 1437,
+      "sha256": "0d13efba1e61749cb75419c316a5e75ecfa89c70bda89452eaccd73f902a04b9"
+    },
+    {
+      "path": "app/src/lib/useViewport.ts",
+      "bytes": 2167,
+      "sha256": "cc6f977ec0e131236427fcf49db33414b8a64fd22c2bfbc39d91bc99be6182c6"
+    },
+    {
+      "path": "app/src/main.tsx",
+      "bytes": 269,
+      "sha256": "6b76a51646b010736118ca62442e2e089639f85c9099e90343b3e300cd301eba"
+    },
+    {
+      "path": "app/src/styles/fonts.css",
+      "bytes": 1349,
+      "sha256": "f12d36dd9f655f4dc3374aa4475acd45cdb6817e890b4176d4c0fa5f28c510a6"
+    },
+    {
+      "path": "app/src/styles/theme.css",
+      "bytes": 5257,
+      "sha256": "caccd129d4d760187a6d9a444d03e98ba53d16b626a1eb9a69cc5683ab29a3e6"
+    },
+    {
+      "path": "app/src/types.ts",
+      "bytes": 3196,
+      "sha256": "fee4754949b856ee42c9d21008c05053ce0907b6b70d2bf59ab03a47cc5caa7b"
+    },
+    {
+      "path": "app/src/vite-env.d.ts",
+      "bytes": 272,
+      "sha256": "14bb94602e22264c5dcf8db3efe999d56ffa4589358cd7f3b93fd528a41f20e9"
+    },
+    {
+      "path": "app/tests/derive.test.ts",
+      "bytes": 7730,
+      "sha256": "a22c5d6c4697db22bda8ea83afa761528f2c4df41e1353b916fd039c36b4d177"
+    },
+    {
+      "path": "app/tsconfig.app.json",
+      "bytes": 689,
+      "sha256": "3401c1297c5ac360e0349868e5c6a4b607825898584d5b4853c674e38e9006af"
+    },
+    {
+      "path": "app/tsconfig.json",
+      "bytes": 119,
+      "sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808"
+    },
+    {
+      "path": "app/tsconfig.node.json",
+      "bytes": 610,
+      "sha256": "6eae9a9fe51296a83da58292fe9ec99d2bceb0d96094988013bdf07dd507027e"
+    },
+    {
+      "path": "app/vite.config.ts",
+      "bytes": 1056,
+      "sha256": "9c64048912a72ca2104ed74cc370a2ef940875d79527d00f5271841063c316e1"
+    },
+    {
+      "path": "assets/ak.hypergryph.com/favicon.ico",
+      "bytes": 32988,
+      "sha256": "b0e493e82918f22edc4ff8349bef98ac2c3d99a672d9764b3f3acc922d7416bd"
+    },
+    {
+      "path": "assets/ak.hypergryph.com/lynchpin",
+      "bytes": 1329,
+      "sha256": "33aa68fe3a0055370ee9f91e1d41f100201aa0d41108fa410a25bb45c8e7656e"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/240.fcddd2.js",
+      "bytes": 398333,
+      "sha256": "45720f4dd230907abcadd514f2b16d80577cb98fb7cc7966335760bb2708be96"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/audios/noise.1f5fdb.mp3",
+      "bytes": 933506,
+      "sha256": "6a7cf85c99e49fa2b4cf84b35f61e232ccb0dc570c938c70bca8dd4fbe806771"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.299ff5.eot",
+      "bytes": 395,
+      "sha256": "9933969afa0bc0ff6827c83898fdc7cb716722d7f1a2d288b86f168bf1fc8b14"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.299ff5.svg",
+      "bytes": 395,
+      "sha256": "7b26033242619ac45aa9256b689f1d73f760525c16249400c382798746b99b59"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.299ff5.ttf",
+      "bytes": 36476,
+      "sha256": "f8cf06b62c0fe9937f3c4c928c50ab6bb20cae439bcffa2f774f742543d12f2f"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.299ff5.woff",
+      "bytes": 396,
+      "sha256": "4394033d245ddeb2b1fb6727ff7e6a84e6bede01cc11cd31ee8111c9de9b2dbe"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.299ff5.woff2",
+      "bytes": 397,
+      "sha256": "e3fe9548c4b09e5819a56c1e3d9daa0c9572e1cbc94185b6ebbd633c51e4d100"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.3117f8.eot",
+      "bytes": 395,
+      "sha256": "ae9017d9b5523449f32907e26047758df23d6bd80bcc08cb319c827b7774461b"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.3117f8.svg",
+      "bytes": 395,
+      "sha256": "61cb60299ba108db751d19ca16510c4e4ea27342e743b1344398ebfb13b2065f"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.3117f8.ttf",
+      "bytes": 395,
+      "sha256": "04152fc7a7e7cd389e3f7a895d4f3fd873da5270391bfddeaa95b78d7220b3eb"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.3117f8.woff",
+      "bytes": 36556,
+      "sha256": "d4b48a6ed761004b0a905a463a5ae188457a4af3b730e57a34884424c63d4ce3"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.3117f8.woff2",
+      "bytes": 397,
+      "sha256": "e94e867d8cca16354e54b9e84a7892a7a40c473f6e480f06aef69ac67736564a"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.931106.eot",
+      "bytes": 36650,
+      "sha256": "350a5f21679c35becba87024e675b791817dd9f89f3cb87535b5dc85b88c5ef9"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.931106.svg",
+      "bytes": 395,
+      "sha256": "2284acab660f398476086b5097e3f38e47b65c1a9d3a8a86f4d3d1efe243ecb9"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.931106.ttf",
+      "bytes": 395,
+      "sha256": "b02584b03c5c8168bd5b12d1eb9a6bb9c4f6fab082831fe73735c4dc183860dd"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.931106.woff",
+      "bytes": 396,
+      "sha256": "57762f5e95ad69730b57934cfa40494979b0f39336fc29d699ad9a153199b1fb"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.931106.woff2",
+      "bytes": 397,
+      "sha256": "a65a10d1b463652e0b1b37c017faa9df6374f69148b32925b783b2306da07f42"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.978609.eot",
+      "bytes": 395,
+      "sha256": "17d0ad866ee09af08ac95c6e31f8b0197433fd32e078d0e8c821e1c3c27c8d80"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.978609.svg",
+      "bytes": 25504,
+      "sha256": "230de2e99bbbfdbacb72416d974ef5ad2481a75526c5b4d79f558a3e481d1a02"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.978609.ttf",
+      "bytes": 395,
+      "sha256": "814008bb9de0d642e331628f424e12b79214261b201a3c592f55f40e5ab4345c"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.978609.woff",
+      "bytes": 396,
+      "sha256": "f2ead9abce3f91cd2827347807bff0dfdc2d4e49c4fdfe9ab7a5115ac571a0c5"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.978609.woff2",
+      "bytes": 397,
+      "sha256": "1b8d4993f11155c3ffe1214743f8afe8316181699e786225bb980fa75f1dcb7c"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.eca50d.eot",
+      "bytes": 395,
+      "sha256": "49667f3e51fb71286d9ad301a3132b6e879ad43419b8d283103d2b80147a8b24"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.eca50d.svg",
+      "bytes": 395,
+      "sha256": "9d1924ee4f8d56bd67ca326fbb6a424969a8ed4df42abb4a736bd2e4c850f237"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.eca50d.ttf",
+      "bytes": 395,
+      "sha256": "6f64abf3cfacc88ced42d7745a9a5eb5cfbd3be00e4db2eae5436abc30f27f3b"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.eca50d.woff",
+      "bytes": 396,
+      "sha256": "781793de99309e19f6ec3fa6bf4525336e70ca4a0d3c56a40fadf47f7a00c9f4"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Bold.eca50d.woff2",
+      "bytes": 10296,
+      "sha256": "f53ced196673645367d6106e54d01067e8a554e2816e553f53ae9bda705aea9f"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.04b4a3.eot",
+      "bytes": 398,
+      "sha256": "3fcb9ee8ca7011637ffde0fe8ffac5f13c7afe1db468252fe3e8b723926953cc"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.04b4a3.svg",
+      "bytes": 398,
+      "sha256": "8a81ebbe44bc37c3edb94f8bccc7c6d1810c04b3c963129b5891ddd8864a1ca0"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.04b4a3.ttf",
+      "bytes": 398,
+      "sha256": "4304a41dcfea154cd9762bee95109e206b6809fc2cead0c8199f309b251c43b0"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.04b4a3.woff",
+      "bytes": 37120,
+      "sha256": "240c67b0eae8c77d96be0f515f5a7bdf9beb3236f26c474444e729ec7880f53b"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.04b4a3.woff2",
+      "bytes": 400,
+      "sha256": "5e40acb3f87ede53ccab8bb7960e5dcfda373bebca1ca5cd8262fa3148ac8b11"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.522abd.eot",
+      "bytes": 398,
+      "sha256": "53e2d387a096d163ea7a2c44c701959258dd09b1a75104f625ec35f9ea328626"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.522abd.svg",
+      "bytes": 26206,
+      "sha256": "4f3610832a41a4a8673438f3a40cc921ed5be97e36bb9c197ad8f6af18669cfa"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.522abd.ttf",
+      "bytes": 398,
+      "sha256": "03ef0eae9454b7523a2113233627b9ae2ecef70c2fea2d935c98f6ed971ec921"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.522abd.woff",
+      "bytes": 399,
+      "sha256": "23db73ab184dd3f5a8017d9f0a5c03df6ca07eb51d9ea1e42ed92a78983f10e4"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.522abd.woff2",
+      "bytes": 400,
+      "sha256": "9b2ed81603ce6a42b20bd0926fe2695e5b5e23862dcefe0d4f83995ac76ac3d3"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.61ccd0.eot",
+      "bytes": 398,
+      "sha256": "3e083660dc14a6abfef0efc89113413e642cddbca3dc98186bb11cda48d3bbb5"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.61ccd0.svg",
+      "bytes": 398,
+      "sha256": "06ca3b6e815f1775bd9c06deb432dc63e219038dd4b78ed94aa2fc4f50bd5085"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.61ccd0.ttf",
+      "bytes": 37040,
+      "sha256": "8231985cd43655736c57146585a7591475dd314e03d07c975808ef42488f6ab4"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.61ccd0.woff",
+      "bytes": 399,
+      "sha256": "c3d80f8abb72890888eab6753d9f0f8b7301ada08789c6cca2f799fd5597355e"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.61ccd0.woff2",
+      "bytes": 400,
+      "sha256": "174279792c15ca917b78a8ff409d7197894fdd08a87c60294b282f44e91aa138"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.6ff1a3.eot",
+      "bytes": 398,
+      "sha256": "ed20b35661dc44df79bf51e421b723fbe6712c0215cdc9a495c2a5d6f255950f"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.6ff1a3.svg",
+      "bytes": 398,
+      "sha256": "92348c184f054bc9cdaf9e90c8d68ca9559e6bb753b3b01190eca5a82923c594"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.6ff1a3.ttf",
+      "bytes": 398,
+      "sha256": "e46f79ad92dc350dd15a1e93be197e7688932598b6a08ed58594f845d726f627"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.6ff1a3.woff",
+      "bytes": 399,
+      "sha256": "465b02bff5da213d447dcdffc9ca3df54ca4e51919d91c4fbb6ee2874d0225f7"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.6ff1a3.woff2",
+      "bytes": 10484,
+      "sha256": "e170b483eeab126f6a60255bab9cd8fc40e13cf8d6bff9675260286e0d46aff2"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.dc2cee.eot",
+      "bytes": 37220,
+      "sha256": "28023ffca24ef366ccfd5eade1bcd1995f4fe62a65fd5ac241fa6097f3960a7c"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.dc2cee.svg",
+      "bytes": 398,
+      "sha256": "4ef79906141ad0d7134ac0f8d1b44719d17143ba6aecb771b557732fe24d0946"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.dc2cee.ttf",
+      "bytes": 398,
+      "sha256": "50d22872dc7f0b59f7746de4c0fac908a1ba560d853009eb669844d07320611c"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.dc2cee.woff",
+      "bytes": 399,
+      "sha256": "3676fec637d641dcd2ec20c4e640e68364790b960b99d88d2f672b6e89255079"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/AcuminPro-Regular.dc2cee.woff2",
+      "bytes": 400,
+      "sha256": "fdfd0edc93eab42ee87d74ba56082a17269650f8779c8a69727e9304a4fe7e4c"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.294bc7.eot",
+      "bytes": 398,
+      "sha256": "135844ef81fd77592dbcd1118c5e4a660297dedc4c8cdbf9eb1c151ef85621b9"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.294bc7.svg",
+      "bytes": 33219,
+      "sha256": "454e03f9aaf34a6d113c43506c313a34fe901fd3b125d4e1721e031619924f05"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.294bc7.ttf",
+      "bytes": 398,
+      "sha256": "d20dc00684caabaabbcdcbb7a5661ba87fb0d45370c6e06acacc80fb01edb426"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.294bc7.woff",
+      "bytes": 399,
+      "sha256": "3eaf2d57fabc2f80d2c1ae48b6fd70f6759ecc87fd3e7f0df68c44a66cf1fecb"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.294bc7.woff2",
+      "bytes": 400,
+      "sha256": "02b4ebbffac8dbaf965009424744e4a4cbe3b0214b63587b6c3bf33d3b290041"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.411bed.eot",
+      "bytes": 398,
+      "sha256": "f4e89dfc7171f7695200d59184110400065cbf94f7fb2bce325786ccfbdc3c23"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.411bed.svg",
+      "bytes": 398,
+      "sha256": "ec4f0a2b4990606860e78ea84cb17fde5deafab76dede2fe82d8fd7aab69b91a"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.411bed.ttf",
+      "bytes": 398,
+      "sha256": "cce3101773abae3e6749b65846c00bec022f1c7b8ab85bcdb9c99940c70fa954"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.411bed.woff",
+      "bytes": 399,
+      "sha256": "cc0b707d0be6be05f3347a17e5fad2d39915181409cfd267985578fd3d14305e"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.411bed.woff2",
+      "bytes": 12584,
+      "sha256": "b125d8a8b5de9163fdb2cea96994c47b9419e60494481a813b85dbe9fafc4103"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.8779b1.eot",
+      "bytes": 398,
+      "sha256": "41e57824ddd9a52db1528fb286ddc13181ca63243e9ca18316451f6094839d5e"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.8779b1.svg",
+      "bytes": 398,
+      "sha256": "1f8d45847693c1ca1ec04da741fdb70898fa2c687f763c7c8d176a5f03718b81"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.8779b1.ttf",
+      "bytes": 27920,
+      "sha256": "d0864f8704b273c04c2deadfc2ae315f182a97052157e9b92358604b2e8b9e0a"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.8779b1.woff",
+      "bytes": 399,
+      "sha256": "3a21cde3de79bfd72bbf7ceebbfd0f6c4f97f8e3e3af708f699f617a9598a089"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.8779b1.woff2",
+      "bytes": 400,
+      "sha256": "97cb69c6b3acf679d01d6ddb0378bf64eeac543fb0b8688e100c4dc12e9536af"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.c230f9.eot",
+      "bytes": 398,
+      "sha256": "0a01df335d42fce03bde2ba125ba42f75d47efc20e7463161867bed1a1a4111b"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.c230f9.svg",
+      "bytes": 398,
+      "sha256": "403591ec6445368b0ac80ed26812be0b53004d39ba3a1765c2e21229fe2e8392"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.c230f9.ttf",
+      "bytes": 398,
+      "sha256": "68a403d3aaf5f548bcabca8a0697f7470faabf0e306cf31fdd410f4c004dedbd"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.c230f9.woff",
+      "bytes": 28012,
+      "sha256": "50589f10be9dd5d9a449fd863ed0672c595090fa0043273e09b73f67b3a969da"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.c230f9.woff2",
+      "bytes": 400,
+      "sha256": "4078eacc5e7276945a10dad717a7a97c1e7f7236ac02cb6f0b1f3b93a44d4d7c"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.eca127.eot",
+      "bytes": 28186,
+      "sha256": "0d8a738b3e998c819c29ceaff20754d00c1df1d832dee7275cc68084f4fc0094"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.eca127.svg",
+      "bytes": 398,
+      "sha256": "a2ef5cde2e985ddfd9d47f7e5e233fc2ffdff51224966679715aa4fb1e1c2da3"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.eca127.ttf",
+      "bytes": 398,
+      "sha256": "0b62853576d87efeb57f04b2d9c86006434b1c281befefd6099e16939a706852"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.eca127.woff",
+      "bytes": 399,
+      "sha256": "7ddb5d279eeb9301b531d5787f051a2028567f27fb0e672ead21fb54fcc945c9"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/Oswald-ExtraLight.eca127.woff2",
+      "bytes": 400,
+      "sha256": "370084c294fbfa2fcc86cf788c0865f1a33560b672ce600f63c6cb39e4c00da1"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.56f75b.eot",
+      "bytes": 403,
+      "sha256": "409feaac7e1fa8e0dff723f98a29bc3dba2bd8087e31a6ea91723ed9d53411c8"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.56f75b.svg",
+      "bytes": 222687,
+      "sha256": "08b5029910f894e8906ee461709a433a1dd435d7ec8afe3ef50014be4b1b08d4"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.56f75b.ttf",
+      "bytes": 403,
+      "sha256": "36b179b038a19c73b033eb27e07ded183c9b0da26b5d799f132ae12af094b619"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.56f75b.woff",
+      "bytes": 404,
+      "sha256": "25c1807a024df847d7cbd33e580fcbd709520546534580393959e26a0b5d55d5"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.56f75b.woff2",
+      "bytes": 405,
+      "sha256": "213d6e9ea1d6e9a79b0b95664a31fff0532b487489ba1f9365ad1d6885c7d69f"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.8e5062.eot",
+      "bytes": 403,
+      "sha256": "dfe14ebc5bcb3c379597a3754ce2aabfcceaa44e5fcd0c7be3d2060d47b4e7cf"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.8e5062.svg",
+      "bytes": 403,
+      "sha256": "b5d7eb7a728fb7e9b3951a304f32f1c1562af8de46232fcc76374f425577669f"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.8e5062.ttf",
+      "bytes": 153852,
+      "sha256": "e97eca965892c4f480c92fc508ff4e165ab7a902cd8529239e0adf62eec0366e"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.8e5062.woff",
+      "bytes": 404,
+      "sha256": "bbadb96820bd51175f9eb006fffb1a6fe24e871df0712bc0e94cb2c96c61dae3"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.8e5062.woff2",
+      "bytes": 405,
+      "sha256": "e8a8c49517d388c0537783dfda45750dbf22e8a21e43bbbe259d86bba34126e6"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.9c1c69.eot",
+      "bytes": 403,
+      "sha256": "4d300c3670aad208888353be17d37dd050b94dcda619e8b5c60c8ed9e7a5c2bb"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.9c1c69.svg",
+      "bytes": 403,
+      "sha256": "2a020afcf8975e1da0fd3ac5120254571fc0dc23fe3fda91879e442a3c57b90e"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.9c1c69.ttf",
+      "bytes": 403,
+      "sha256": "909156f193b28a5621960145c0b97452c623f4bd37c1585f3a6e51981dd287bd"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.9c1c69.woff",
+      "bytes": 404,
+      "sha256": "2fd7be9f6a332f3c9b8f8a2f52daadf48866b83e66aa5c242d248852d3200a9d"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.9c1c69.woff2",
+      "bytes": 64152,
+      "sha256": "a9e7860806c6613795f57005a60c7a6ece674eb57c334fffa5f5bfb5220e43df"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.ea58dd.eot",
+      "bytes": 403,
+      "sha256": "b0e01d9e662dae34666abfcfe23638176fd5cc6d771bc25dcbebfa940d2ddc7d"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.ea58dd.svg",
+      "bytes": 403,
+      "sha256": "6dd459125d2584b6dadbd276b3175a5523053ec0d89417e83e00bf4f2a1b30d9"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.ea58dd.ttf",
+      "bytes": 403,
+      "sha256": "677611de2aca7eb6efa5d4c244c6266bd9cee23ddc8f694bf138a9bc638f75de"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.ea58dd.woff",
+      "bytes": 153928,
+      "sha256": "a6bab789da498558986df18e60b50596d254485a38b6831b406fafbdd22e1a46"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.ea58dd.woff2",
+      "bytes": 405,
+      "sha256": "762891176dc7a2f4fae2f10b7e0978bde007a333f4eeadbfb907970e5e3c3394"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.fc57a6.eot",
+      "bytes": 154138,
+      "sha256": "ccb3c2c5ee707a6851c4889ebf52c182250a2eb2e63abee787eeccb084e10b99"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.fc57a6.svg",
+      "bytes": 403,
+      "sha256": "0a84d0fc427804174303fb10b514ce409a18b8497b89dc15b1cf93ceb79becb9"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.fc57a6.ttf",
+      "bytes": 403,
+      "sha256": "d316810d64e11f46b0fcde99d8460d82feedf2b4ef940ffa20932de847219a00"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.fc57a6.woff",
+      "bytes": 404,
+      "sha256": "a35b647f02d6082b06f3d87ec8a334a166b283618ffec8bb29b8979038c7996a"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/fonts/SourceHanSerifCN-Light.fc57a6.woff2",
+      "bytes": 405,
+      "sha256": "f29db4cc92969c56888f89cecd36fcb2c688351b15e2a68d6ac724f092d38cd5"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/imgs/icon_logout.0808ce.png",
+      "bytes": 328,
+      "sha256": "6151d618b7f5f378dd72698c566f2e77db8e7753b2fba3e4c6d950c0e2a87454"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/assets/imgs/icon_switch.8642e0.png",
+      "bytes": 3040,
+      "sha256": "54624db8ede7d7377e7727ee04be77e6284dc037ced7003bc67013fb9d6992e1"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/commons.4ad5a5.js",
+      "bytes": 985047,
+      "sha256": "096a640c0220c961251bee0cd6eb3f63f23aa009de5a2eca250061db27717233"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/lynchpin.3948b8.css",
+      "bytes": 16373,
+      "sha256": "76529a5ae20b6f652016fa64e36e4bd71494c765d8d03198ea1f207b61fac875"
+    },
+    {
+      "path": "assets/web.hycdn.cn/arknights/puzzle/lynchpin.a134ee.js",
+      "bytes": 64379,
+      "sha256": "231633424177a80f6c8769ecdce34efaec64f30a3ca0e8f6f2d762c902238665"
+    },
+    {
+      "path": "assets/web.hycdn.cn/hg_account_web_sdk/lib/3.3.0/439.e11261e277d77a3e9388.js",
+      "bytes": 418865,
+      "sha256": "957c4af62fcf57a4800dd0dd3c0c585f9f01c1cf4c9d73570391910ac5c4cede"
+    },
+    {
+      "path": "assets/web.hycdn.cn/hg_account_web_sdk/lib/3.3.0/assets/ak-header-bg.3d4e97044a24b025009e.png",
+      "bytes": 27765,
+      "sha256": "10da416a9d93d06ba8dc05828153ada3622b66fe0b944f86004dbf73bb2e6724"
+    },
+    {
+      "path": "assets/web.hycdn.cn/hg_account_web_sdk/lib/3.3.0/assets/ef-bg-bottom-right.6153bd1715acad456bf6.svg",
+      "bytes": 210331,
+      "sha256": "1c83b96dd25a154c0ab0b64f22a4e3728f9d651ef5df42a3826822ce6d8abeef"
+    },
+    {
+      "path": "assets/web.hycdn.cn/hg_account_web_sdk/lib/3.3.0/assets/ef-bg-top-left.7448823f5279f5995857.svg",
+      "bytes": 10182,
+      "sha256": "4ddac0e1c1c10a95b006944b93cf5c28a48d3ab37b2bd9c0bc9308a7e4df6c40"
+    },
+    {
+      "path": "assets/web.hycdn.cn/hg_account_web_sdk/lib/3.3.0/assets/ef-header-bg.2dc6d833b3055a6e5e82.png",
+      "bytes": 52666,
+      "sha256": "9190ea43a49f2596f3bb52ee2ce999433752a98d44040a72b6e0e87d693dcc77"
+    },
+    {
+      "path": "assets/web.hycdn.cn/hg_account_web_sdk/lib/3.3.0/assets/gf-header-bg.3f04de5eac58115b6e7d.png",
+      "bytes": 86647,
+      "sha256": "377873f4bcfdb93a79b87179484aec9608f83cd983fc261aaee2eb58d5f11906"
+    },
+    {
+      "path": "assets/web.hycdn.cn/hg_account_web_sdk/lib/3.3.0/assets/logo.10d87804208806033630.png",
+      "bytes": 7178,
+      "sha256": "4678508b4a67b4f4923be7b403fba3181ff729e036cc218dec3ce8a32bc403b7"
+    },
+    {
+      "path": "assets/web.hycdn.cn/hg_account_web_sdk/lib/3.3.0/assets/no-role.9d7af0c4592c1765a029.svg",
+      "bytes": 8335,
+      "sha256": "a58b1171526f69776278f0a6b581b2a0e87b313f26db2ffefab41c5f82f80417"
+    },
+    {
+      "path": "assets/web.hycdn.cn/hg_account_web_sdk/lib/3.3.0/assets/role-bg.cd5846c78deb54616e8a.jpg",
+      "bytes": 20873,
+      "sha256": "c2b93d09b48cadf63edf14c9850c88e97d54caa243e5cbb98d6f742ea4acaab7"
+    },
+    {
+      "path": "assets/web.hycdn.cn/hg_account_web_sdk/lib/3.3.0/hg-account-web-sdk.min.1789556680759.js",
+      "bytes": 442382,
+      "sha256": "1ca2b104be12fe6eb2f3a33336ab9f60510a40fd9bf4e30acee99386ddf8d16c"
+    },
+    {
+      "path": "assets/web.hycdn.cn/hg_web_sdk/lib/3.0.1/hg-web-sdk.min.1789556680904.js",
+      "bytes": 72023,
+      "sha256": "41bef5780fff0060d6976828c103d08ee2f81d9c09c7037003927c5dd9bd604c"
+    },
+    {
+      "path": "assets/web.hycdn.cn/hg_web_sdk/lib/sdk.entry.1789556680634.js",
+      "bytes": 7465,
+      "sha256": "d133a2dbad2f53b6b114bc753da7e71fd299657a04d0d5a0fe0e590ba10fe0e4"
+    },
+    {
+      "path": "assets/web.hycdn.cn/seed/sentry-telemetry/client.1787109720940.js",
+      "bytes": 66937,
+      "sha256": "4080d516ea3aa2c289403259e86223cc52043eb559bdd210832f9953ebb8a544"
+    },
+    {
+      "path": "css/app.local.css",
+      "bytes": 16413,
+      "sha256": "2158eab6d9a44efab041eafe02661e0903d29a9bdfbfee9118eb84eec053aaba"
+    },
+    {
+      "path": "css/lynchpin.3948b8.css",
+      "bytes": 16373,
+      "sha256": "76529a5ae20b6f652016fa64e36e4bd71494c765d8d03198ea1f207b61fac875"
+    },
+    {
+      "path": "css/page.computed.css",
+      "bytes": 105121,
+      "sha256": "6eb84ccddabb818538926840acaab2d4e5d991a70998705db1fbf92a31a7e3e1"
+    },
+    {
+      "path": "docs/questions.md",
+      "bytes": 7100,
+      "sha256": "9c4214fdfe725e0c63e07142aae9df6b1d5093fcb1c5e50ebd17913bc41e9358"
+    },
+    {
+      "path": "js/240.fcddd2.js",
+      "bytes": 398333,
+      "sha256": "45720f4dd230907abcadd514f2b16d80577cb98fb7cc7966335760bb2708be96"
+    },
+    {
+      "path": "js/439.e11261e277d77a3e9388.js",
+      "bytes": 418865,
+      "sha256": "957c4af62fcf57a4800dd0dd3c0c585f9f01c1cf4c9d73570391910ac5c4cede"
+    },
+    {
+      "path": "js/commons.4ad5a5.js",
+      "bytes": 985047,
+      "sha256": "096a640c0220c961251bee0cd6eb3f63f23aa009de5a2eca250061db27717233"
+    },
+    {
+      "path": "js/lynchpin.a134ee.js",
+      "bytes": 64379,
+      "sha256": "231633424177a80f6c8769ecdce34efaec64f30a3ca0e8f6f2d762c902238665"
+    },
+    {
+      "path": "package.json",
+      "bytes": 648,
+      "sha256": "8a381cb409e7168e45922b86f6935575c5c126795ba3a6502fc7f864995a1176"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "bytes": 38411,
+      "sha256": "d5c1492346385e90dd7da25acf581540bb0f413a806a7f276b4dcae1aa63f405"
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "bytes": 796,
+      "sha256": "d0c24eb3b0b2514c48818ede3f5af6af288464cb5208b257777040ceebff6d17"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5262,
+      "sha256": "53062b808b3321b364ba95eef172e714dd523bce7edf9c530140924865fb5517"
+    },
+    {
+      "path": "state/api-responses.json",
+      "bytes": 10024,
+      "sha256": "2012f2f3e84f79d4b2222cc741bfe1eeba5a05cf3a3abe5c82eee8fc9e777e46"
+    },
+    {
+      "path": "state/page-state.json",
+      "bytes": 4294,
+      "sha256": "306919823082177a8586833c8c178f8d5e11c4487b04172645c180b5cbc392a7"
+    }
+  ]
+}

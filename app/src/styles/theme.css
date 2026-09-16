@@ -1,0 +1,174 @@
+/* ============================================================================
+   设计令牌 + 全局基线
+   原站的做法：把视口换算成 --vmin / --vmax / --vw / --vh 四个变量，所有尺寸用它
+   的倍数表达（110vmin 的圆环、80vmin 的选项列表…），再由 JS 写入根元素。
+   这里保留同一套变量，同时补上 clamp() 形式的流式尺寸，做到"原站一致 + 更平滑"。
+   ========================================================================== */
+
+@import 'tailwindcss';
+@import './fonts.css';
+
+/**
+ * 取色与字体令牌。
+ *
+ * 注意：这里**不用** Tailwind 的 @theme 块。Tailwind v4 只会输出被工具类实际引用到的
+ * theme 变量，而本项目的样式是手写 CSS（非工具类），@theme 里的变量会被 tree-shake 掉，
+ * 结果 var(--color-quest-r0) 解析失败、背景退化成继承来的黑色 —— 这个坑已经踩过一次。
+ * 因此直接声明成普通的 :root 自定义属性，保证一定会被输出。
+ */
+:root {
+  /* 取色：直接来自原站 CSS */
+  --color-ink: #202020; /* 圆环描边 / 拨盘文字 / 进度条 */
+  --color-quest-r0: #0006ff; /* 主背景（r0 = pxd_Yd） */
+  --color-quest-r1: #c6c6c6; /* 备用背景（r1 = XbQQLM） */
+  --color-quest-base: #000;
+  --color-hairline: hsl(0 0% 100% / 0.17); /* 加载进度槽 */
+  --color-choice: hsl(0 0% 100% / 0.6); /* 选项默认色 */
+  --color-choice-muted: hsl(0 0% 100% / 0.35); /* 选项禁用色 */
+
+  /* 字体 */
+  --font-serif-cn: 'SourceHanSerifCN-Light', 'Songti SC', serif;
+  --font-acumin: 'AcuminPro-Regular', system-ui, sans-serif;
+  --font-acumin-bold: 'AcuminPro-Bold', system-ui, sans-serif;
+  --font-oswald: 'Oswald-ExtraLight', system-ui, sans-serif;
+
+  /* 动效时长：来自原站 transition / gsap timeline */
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-out-cubic: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --ease-in-out-sine: cubic-bezier(0.37, 0, 0.63, 1);
+}
+
+/* ---------------------------------------------------------------------------
+   视口单位变量：原站的 JS 会覆盖 :root 上的 --vmin/--vmax/--vw/--vh。
+   纯 CSS 回退（1vmin / 1vw）在没有 JS 时同样可用。
+   -------------------------------------------------------------------------- */
+:root {
+  --vmin: 1vmin;
+  --vmax: 1vmax;
+  --vw: 1vw;
+  --vh: 1vh;
+
+  color-scheme: dark;
+}
+
+/* 原站的根字号阶梯，逐条照搬：
+     默认                    16px（对应 CSS 里那条裸的 html{font-size:16px}）
+     max-width:800px         calc(var(--vw) * 2)  —— 即视口宽度的 2%
+     portrait & max-width:375px        12px
+     portrait & max-width:320px        10px
+     landscape & max-height:375px      12px
+     landscape & max-height:320px      10px
+     landscape & max-height:240px       8px
+
+   全站的 em 尺寸都挂在这个根字号上，所以这几条断点决定了小屏下的整体观感。
+   1800px 宽时线上实测就是 16px —— 与下面第一条一致。 */
+html {
+  /* 原站：html{height:100%;width:100%}。
+     这条不能少：body 用的是 height:100%，没有它整条高度链会塌成 0，
+     表现就是"计算样式是蓝的、画出来却是黑的"。 */
+  height: 100%;
+  width: 100%;
+  font-size: 16px;
+}
+
+@media only screen and (max-width: 800px) {
+  html {
+    font-size: calc(var(--vw, 1vw) * 2);
+  }
+}
+
+@media only screen and (orientation: portrait) and (max-width: 375px) {
+  html {
+    font-size: 12px;
+  }
+}
+
+@media only screen and (orientation: portrait) and (max-width: 320px) {
+  html {
+    font-size: 10px;
+  }
+}
+
+@media only screen and (orientation: landscape) and (max-height: 375px) {
+  html {
+    font-size: 12px;
+  }
+}
+
+@media only screen and (orientation: landscape) and (max-height: 320px) {
+  html {
+    font-size: 10px;
+  }
+}
+
+@media only screen and (orientation: landscape) and (max-height: 240px) {
+  html {
+    font-size: 8px;
+  }
+}
+
+body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+  background-color: var(--color-quest-base);
+  color: #fff;
+
+  /* 原站没有自己的 reset，行高就是浏览器默认的 `normal`。
+     Tailwind v4 的 preflight 会把 line-height 设成 1.5，那会让拨盘行高从 21.5px
+     变成 27px、7 行间距整体偏移（实测最后一行差 6px）。这里改回 normal 对齐原站。 */
+  line-height: normal;
+}
+
+/* 原站：#root,body>div{height:100%;width:100%;display:flex} */
+#root,
+body > div {
+  height: 100%;
+  width: 100%;
+}
+
+#root,
+#root > div,
+body > div {
+  display: flex;
+}
+
+#root > div {
+  flex: 1 1;
+  overflow: auto;
+}
+
+li,
+ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  /* 原站仅靠无语义 img + alt=""；这里保留同样行为并避免拖拽 */
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* 尊重系统的"减少动态效果"偏好。
+   原站没有处理这一点，属于本实现的可用性增强。 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

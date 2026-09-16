@@ -1,0 +1,40 @@
+# ---- 依赖 ----
+node_modules/
+
+# ---- 构建产物 ----
+dist/
+.vite/
+*.tsbuildinfo
+
+# ---- 日志 ----
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# ---- 环境变量（可能含凭据）----
+.env
+.env.*
+!.env.example
+
+# ---- 编辑器 / 系统 ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# ---- 本地临时 ----
+*.local
+.cache/
+
+# ---- 抓取过程的中间产物（含原始 cookie / token，故不入库）----
+# 保真度结论与校验和都已固化到 README 与 state/ 中
+_work/
+
+# ---- 快照与截屏 ----
+# 二进制 / 体积大且非源码：site/ 是离线网页快照，screenshots/ 与 app/screenshots/ 是截图。
+# 它们仍保留在工作目录中，只是不进版本控制。
+site/
+screenshots/
+app/screenshots/

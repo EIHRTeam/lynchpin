@@ -1,0 +1,52 @@
+/* 逐字显示 (gdNbOU / dMlibd / qvZlT7 / LCZgrv) */
+
+.typeText {
+  min-height: 2.5em;
+  text-align: center;
+}
+
+.contentWrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.content {
+  display: inline-block;
+  line-height: 2.5em;
+  vertical-align: middle;
+  white-space: pre-wrap;
+}
+
+.content > span {
+  display: inline-block;
+  transition: opacity 0.36s;
+}
+
+/* 光标：1px 竖线 + 0.3s 交替闪烁，宽度由 JS 跟随已显示文本 */
+.cursor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: inline-block;
+  box-sizing: border-box;
+  margin-left: 0.1em;
+  border-left: 1px solid #fff;
+  line-height: 1em;
+  vertical-align: middle;
+  animation: kfBlink 0.3s linear infinite alternate-reverse;
+}
+
+.cursor::before {
+  content: '\3000';
+  display: inline-block;
+}
+
+@keyframes kfBlink {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}

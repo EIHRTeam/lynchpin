@@ -1,0 +1,292 @@
+/* ============================================================================
+   答题场景的视觉层。类名与尺寸体系沿用原站（括号内为原站 hash 类名），
+   数值全部来自抓取到的 lynchpin.3948b8.css。
+   ========================================================================== */
+
+/* 外层容器 (Q8pW95) */
+.quest {
+  background-color: var(--color-quest-base);
+  height: 100%;
+  width: 100%;
+}
+
+/* 场景根 (hcKr7K + pxd_Yd / XbQQLM) */
+.questScene {
+  height: 100%;
+  width: 100%;
+  background-color: var(--color-quest-base);
+  transition: background-color 1s;
+}
+
+.questScene[data-r='0'] {
+  background-color: var(--color-quest-r0);
+}
+
+.questScene[data-r='1'] {
+  background-color: var(--color-quest-r1);
+}
+
+/* 主内容区 (XUszk0)：中文衬线正文 */
+.questMain {
+  height: 100%;
+  width: 100%;
+  color: #fff;
+  font-family: var(--font-serif-cn);
+}
+
+/* ---------------------------------------------------------------------------
+   顶部角色栏 (rsLQgK / Yqgkp4 / jfmXC4 / ejr2Hs / n0vc4k)
+   -------------------------------------------------------------------------- */
+.roleInfoWrapper {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 1em;
+  filter: drop-shadow(0 0 2px #000);
+}
+
+.roleInfo {
+  display: flex;
+  top: 0;
+  color: #fff;
+  font-size: 1.25em;
+  cursor: pointer;
+}
+
+.roleActionGroup {
+  display: flex;
+  flex-direction: row;
+}
+
+.roleAction {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 2em;
+  height: 2em;
+  padding: 0.4em;
+  cursor: pointer;
+}
+
+.roleAction img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.roleAction.roleSwitch img {
+  max-width: 80%;
+}
+
+/* 加载失败时的兜底面板（原站是 toast；这里改为可直接重试的面板） */
+.errorPane {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-family: var(--font-serif-cn);
+  text-align: center;
+}
+
+.errorRetry {
+  padding: 0.5em 1.5em;
+  border: 1px solid hsl(0 0% 100% / 0.4);
+  border-radius: 999px;
+  color: #fff;
+  transition: background-color 0.25s;
+}
+
+.errorRetry:hover {
+  background-color: hsl(0 0% 100% / 0.12);
+}
+
+/* ---------------------------------------------------------------------------
+   背景层 (ueMMDx)：两个 110vmin 的大圆环 + 2x2 呼吸圆
+   -------------------------------------------------------------------------- */
+.background {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* 圆环容器 (KS_ILX)，可选 cycle1 / cycle2 */
+.cycle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(var(--vmin, 1vmin) * 110);
+  height: calc(var(--vmin, 1vmin) * 110);
+  margin-top: calc(var(--vmin, 1vmin) * -55);
+  margin-left: calc(var(--vmin, 1vmin) * -55);
+  opacity: 0;
+  transition: opacity 0.6s;
+  pointer-events: none;
+}
+
+.cycle path {
+  stroke: var(--color-ink);
+}
+
+/* 左环镜像 (xJq10S) */
+.cycle1 svg {
+  transform: rotate(90deg) scaleX(-1);
+}
+
+/* 右环 (TzYVPQ) */
+.cycle2 svg {
+  transform: rotate(90deg);
+}
+
+/* 原站动画：两个环各自从视口外滑入到中心，29.5s，cubic-bezier(.37,0,.63,1)。
+   进入方向由 begin / end 两个类控制，并在 29.5s 内缓慢归位。 */
+.background.active .cycle {
+  opacity: 1;
+  transition: transform 29.5s var(--ease-in-out-sine);
+}
+
+/* 背景环的描边扫描在挂载时立即开始（原站 gsap 无延迟），
+   与 .drawRing 的 600ms 延迟区分开（后者用于加载页与结果页）。 */
+.background.active .cycle path {
+  animation-delay: 0s;
+}
+
+.background.active .cycle1.begin {
+  transform: translateX(calc(var(--vw, 1vw) * -50));
+}
+
+.background.active .cycle1.end {
+  transform: translateX(0);
+}
+
+.background.active .cycle2.begin {
+  transform: translateX(calc(var(--vw, 1vw) * 50));
+}
+
+.background.active .cycle2.end {
+  transform: translateX(0);
+}
+
+/* 竖屏时改为纵向位移，避免圆环跑出画面（原站对 cycle 的 media 覆盖） */
+@media (orientation: portrait) {
+  .background.active .cycle1.begin {
+    transform: translateY(calc(var(--vh, 1vh) * -50));
+  }
+
+  .background.active .cycle2.begin {
+    transform: translateY(calc(var(--vh, 1vh) * 50));
+  }
+}
+
+/* 2x2 呼吸圆 (YHNvHQ > Ym5faw) */
+.backgroundMovement {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(var(--vmin, 1vmin) * 98);
+  height: calc(var(--vmin, 1vmin) * 98);
+  margin-top: calc(var(--vmin, 1vmin) * -49);
+  margin-left: calc(var(--vmin, 1vmin) * -49);
+  display: flex;
+  flex-flow: row wrap;
+  align-content: space-between;
+  justify-content: space-between;
+  opacity: 0;
+}
+
+.background.active .backgroundMovement {
+  opacity: 1;
+}
+
+.round {
+  position: relative;
+  width: 48%;
+  height: 48%;
+  border-radius: 50%;
+  background-color: #fff;
+  opacity: 0.02;
+  animation: kfBreath 2.4s linear 0s infinite forwards;
+}
+
+.round:nth-of-type(1) {
+  animation-delay: 0s;
+}
+
+.round:nth-of-type(2) {
+  animation-delay: 0.6s;
+}
+
+.round:nth-of-type(3) {
+  animation-delay: 1.2s;
+}
+
+.round:nth-of-type(4) {
+  animation-delay: 1.8s;
+}
+
+/* 圆心 (Ym5faw:after) */
+.round::after {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 14%;
+  height: 14%;
+  margin-top: -7%;
+  margin-left: -7%;
+  border-radius: 50%;
+  background-color: var(--color-ink);
+}
+
+/* 原站 keyframes 名为 B5z4ae */
+@keyframes kfBreath {
+  0% {
+    opacity: 0.02;
+  }
+
+  25% {
+    opacity: 0.07;
+  }
+
+  50% {
+    opacity: 0.02;
+  }
+}
+
+/* 描边扫描动画：strokeDashoffset 630 -> 0，1600ms easeOutCubic。
+   原站用 gsap 实现；这里拆成三个变体对应三处调用点（延迟不同）：
+     .drawNow      背景环 / 加载环 —— 挂载即开始
+     .drawDelayed  结果环 —— 延迟 600ms
+     .drawStatic   不参与动画（例如加载页环由父级 timeline 控制时） */
+@keyframes drawRing {
+  from {
+    stroke-dashoffset: 630;
+  }
+
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.drawNow,
+.drawDelayed {
+  animation: drawRing 1.6s var(--ease-out-cubic) forwards;
+}
+
+.drawNow {
+  animation-delay: 0ms;
+}
+
+.drawDelayed {
+  animation-delay: 600ms;
+}

@@ -1,0 +1,40 @@
+/* ============================================================================
+   原站字体 —— 文件来自抓取的 web.hycdn.cn/arknights/puzzle/assets/fonts/
+   AcuminPro / Oswald 为拉丁字体，SourceHanSerifCN-Light 为中文衬线正文
+   ========================================================================== */
+
+@font-face {
+  font-family: 'AcuminPro-Bold';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/AcuminPro-Bold.woff2') format('woff2'),
+       url('/assets/fonts/AcuminPro-Bold.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'AcuminPro-Regular';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/AcuminPro-Regular.woff2') format('woff2'),
+       url('/assets/fonts/AcuminPro-Regular.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Oswald-ExtraLight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/Oswald-ExtraLight.woff2') format('woff2'),
+       url('/assets/fonts/Oswald-ExtraLight.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'SourceHanSerifCN-Light';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/SourceHanSerifCN-Light.woff2') format('woff2'),
+       url('/assets/fonts/SourceHanSerifCN-Light.woff') format('woff');
+}

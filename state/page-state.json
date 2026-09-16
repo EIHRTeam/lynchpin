@@ -1,0 +1,143 @@
+{
+  "localStorage": {
+    "#deviceIDS": "<redacted>",
+    "HG_ACCOUNT_SDK_GRAYSCALE_CONFIG": "{\"stable\":{\"version\":\"3.3.0\"}}",
+    "HG_WEB_SDK_GRAYSCALE_CONFIG": "{\"stable\":{\"version\":\"3.0.1\"}}",
+    "hg_sdk_device_id": "<redacted>",
+    "#eventLogDeviceId": "158620767db84bf5a560002918afe3da",
+    "__eventlog_visited_pages__:tw1pons1ra4r49pdrz2xmrij": "[\"/news/1499\",\"/news/2023075795.html\",\"/is/blackflowofdrowningseekers\",\"/\",\"/special/amb-2026-concept\",\"/news\",\"/is/samiexpedition\",\"/lynchpin\",\"/standbyherside\",\"/bymyside\"]",
+    "APP_CURRENT_ROLE:arknights": "<redacted>",
+    "pauseAndPlay": "true",
+    "vpause": "undefined",
+    "#trackingCode": "s7cr4rajmk7u",
+    "__eventlog_visited_pages__:neUOhxcw2rIx8pkUYdWUoRSC": "[\"/news/1499\",\"/news/2023075795.html\",\"/is/blackflowofdrowningseekers\",\"/\",\"/special/amb-2026-concept\",\"/news\",\"/is/samiexpedition\",\"/special/amb-2026\",\"/lynchpin\",\"/standbyherside\",\"/bymyside\"]",
+    "ONE_ACCOUNT_ROLE_META": "<redacted>",
+    "__eventlog_visited_pages__:v3p5ji9hsum5238gm6yt0diu": "[\"/special/amb-2026\"]",
+    "rogue_6_current_game_data_246915514": "<redacted>"
+  },
+  "sessionStorage": {
+    "HG_OAUTH_TOKEN:be36d44aa36bfb5b": "<redacted>",
+    "APP_ROLE_U8_TOKEN:246915514": "<redacted>"
+  },
+  "cookie": "hg_sdk_track_id=<redacted>; puzzle=<redacted>",
+  "caches": "available",
+  "url": "https://ak.hypergryph.com/lynchpin",
+  "title": "Stand by Her Side | 明日方舟",
+  "scroll": {
+    "x": 0,
+    "y": 0,
+    "h": 1305,
+    "w": 933
+  },
+  "viewport": {
+    "w": 889,
+    "h": 903,
+    "dpr": 2
+  },
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
+  "language": "en-US",
+  "swRegistrations": "present",
+  "allCookies": [
+    {
+      "name": "ACCOUNT",
+      "value": "<redacted>",
+      "domain": ".hypergryph.com",
+      "path": "/account/info/hg",
+      "expires": 1812208565.603553,
+      "size": 31,
+      "httpOnly": true,
+      "secure": true,
+      "session": false,
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "sourcePort": 443
+    },
+    {
+      "name": "hg_sdk_track_id",
+      "value": "<redacted>",
+      "domain": "ak.hypergryph.com",
+      "path": "/",
+      "expires": -1,
+      "size": 51,
+      "httpOnly": false,
+      "secure": true,
+      "session": true,
+      "sameSite": "Lax",
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "sourcePort": 443
+    },
+    {
+      "name": "hg_sdk_track_id",
+      "value": "<redacted>",
+      "domain": "endfield.hypergryph.com",
+      "path": "/",
+      "expires": -1,
+      "size": 51,
+      "httpOnly": false,
+      "secure": true,
+      "session": true,
+      "sameSite": "Lax",
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "sourcePort": 443
+    },
+    {
+      "name": "aliyungf_tc",
+      "value": "<redacted>",
+      "domain": "web-api.hypergryph.com",
+      "path": "/",
+      "expires": -1,
+      "size": 75,
+      "httpOnly": true,
+      "secure": false,
+      "session": true,
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "sourcePort": 443
+    },
+    {
+      "name": "aliyungf_tc",
+      "value": "<redacted>",
+      "domain": "as.hypergryph.com",
+      "path": "/",
+      "expires": -1,
+      "size": 75,
+      "httpOnly": true,
+      "secure": false,
+      "session": true,
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "sourcePort": 443
+    },
+    {
+      "name": "aliyungf_tc",
+      "value": "<redacted>",
+      "domain": "binding-api-account-prod.hypergryph.com",
+      "path": "/",
+      "expires": -1,
+      "size": 75,
+      "httpOnly": true,
+      "secure": false,
+      "session": true,
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "sourcePort": 443
+    },
+    {
+      "name": "puzzle",
+      "value": "<redacted>",
+      "domain": "ak.hypergryph.com",
+      "path": "/",
+      "expires": -1,
+      "size": 464,
+      "httpOnly": false,
+      "secure": false,
+      "session": true,
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "sourcePort": 443
+    }
+  ],
+  "_redacted": "凭据已脱敏：cookie 值与设备标识被替换为 <redacted>，键名保留用于说明。"
+}

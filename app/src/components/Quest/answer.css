@@ -1,0 +1,75 @@
+/* 选项按钮 (E8jm2f / yisUgR / Pg6Oau / AyeIEn / tpJa93) */
+
+.answer {
+  position: relative;
+  padding: 1em;
+  cursor: pointer;
+}
+
+.answer.isDisabled {
+  pointer-events: none;
+}
+
+.answer.isDisabled .answerLabel {
+  color: var(--color-choice-muted);
+}
+
+/* 悬停：文字变白 + 下划线展开 */
+.answerLabel {
+  position: relative;
+  display: block;
+  height: 2em;
+  line-height: 2em;
+  color: var(--color-choice);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.5em;
+  transition: color 0.35s;
+  white-space: nowrap;
+}
+
+.answer:hover:not(.isDisabled) .answerLabel {
+  color: #fff;
+}
+
+.answer:hover:not(.isDisabled) .answerLabel::after {
+  transform: scaleX(1);
+}
+
+.answerLabel::after {
+  content: '';
+  display: block;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  border-bottom: 1px solid #fff;
+  transform: scaleX(0);
+  transition: transform 0.25s;
+}
+
+/* 两个叠放的文本层：上层做"按下放大"的效果 */
+.answerText {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: hsl(0 0% 100% / 0);
+  white-space: nowrap;
+  transition:
+    color 0.45s,
+    transform 0.45s ease-out;
+}
+
+/* 可见的那一层 */
+.answerText:first-child {
+  position: relative;
+  color: inherit;
+}
+
+.answerText.isGhost {
+  color: hsl(0 0% 100% / 0);
+}
+
+.answerText.isPressed {
+  color: hsl(0 0% 100% / 0);
+  transform: scale(2);
+}

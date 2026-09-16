@@ -1,0 +1,85 @@
+/* 引导 / 提问面板的过渡与布局
+   (GaXiAo / ZeN5PQ, sPteU8 / mGBWwJ, bscwWE / gGZa2A) */
+
+/* 引导面板 (GaXiAo)：位于中心偏下 */
+.guide {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 4em);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 提问面板 (ZeN5PQ)：位置与引导一致，但提示文案在下方出现 */
+.question {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 4em);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 选项组 (sPteU8 / mGBWwJ)：在当前内容下方 1em */
+.answerGroup {
+  position: absolute;
+  top: 100%;
+  margin-top: 1em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 过渡：数据态驱动 opacity，避免依赖 react-transition-group */
+.answerGroup[data-phase='waiting'] {
+  opacity: 0;
+}
+
+.answerGroup[data-phase='entering'] {
+  opacity: 0;
+  transition: opacity 0.6s;
+}
+
+.answerGroup[data-phase='entered'] {
+  opacity: 1;
+  transition: opacity 0.6s;
+}
+
+.answerGroup[data-phase='exiting'],
+.answerGroup[data-phase='exited'] {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.6s;
+}
+
+/* 每个选项的淡入上移 (bscwWE / gGZa2A) */
+.answerWrapper {
+  opacity: 0;
+  transform: translateY(1em);
+}
+
+.answerWrapper[data-phase='entered'] {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.6s,
+    transform 0.6s ease-in;
+}
+
+/* 窄屏：选项组改为流式排布，避免绝对定位超出可视区 */
+@media (max-width: 640px) {
+  .guide,
+  .question {
+    bottom: 46%;
+  }
+
+  .answerGroup {
+    position: static;
+    margin-top: 1.5em;
+  }
+}

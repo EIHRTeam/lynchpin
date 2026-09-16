@@ -1,0 +1,143 @@
+/* 结果盘面 (atbUMm / uz2WoZ / QYPvI9 / m41paQ / FNSNLr / PPN8I2 / J7crV9 / iPgtkG / vKYDCG) */
+
+.result {
+  height: 100%;
+  width: 100%;
+}
+
+/* 结果环：110vmin，居中 */
+.resultCycle {
+  opacity: 1;
+}
+
+.resultCycle path {
+  stroke: var(--color-ink);
+}
+
+/* 7 行选择项：80vmin 宽、64vmin 高的区域，两端对齐 */
+.choiceList {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: calc(var(--vmin, 1vmin) * 80);
+  height: calc(var(--vmin, 1vmin) * 64);
+  margin-top: calc(var(--vmin, 1vmin) * -32);
+  margin-left: calc(var(--vmin, 1vmin) * -40);
+}
+
+/* 每行：序号在左、结果字母在右 */
+.choiceItem {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  color: var(--color-ink);
+  font-family: var(--font-acumin-bold);
+  font-size: 1.125em;
+  opacity: 0;
+  transform: translateY(50%);
+  animation: choiceIn 600ms var(--ease-out-quart) forwards;
+}
+
+@keyframes choiceIn {
+  from {
+    opacity: 0;
+    transform: translateY(50%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* "synchronized"：结果环下方的居中说明 */
+.finial {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 10em;
+  height: 2em;
+  margin-top: -1em;
+  margin-left: -5em;
+  color: var(--color-ink);
+  font-family: var(--font-acumin);
+  font-size: 1em;
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+  opacity: 0;
+  animation: fadeIn 360ms linear 2000ms forwards;
+}
+
+/* 结果分布 + 排名 */
+.globalResult {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: calc(var(--vmin, 1vmin) * 80);
+  height: calc(var(--vmin, 1vmin) * 64);
+  margin-top: calc(var(--vmin, 1vmin) * 32);
+  margin-left: calc(var(--vmin, 1vmin) * -40);
+  opacity: 0;
+  animation: fadeIn 360ms linear 2600ms forwards;
+}
+
+/* 双色进度条：A 段是"同意"占比 */
+.resultDistribution {
+  display: flex;
+  flex-direction: row;
+  width: 9.5em;
+  height: 0.5em;
+}
+
+.resultBar {
+  box-sizing: border-box;
+  flex: 1 1;
+  height: 100%;
+  border: 1px solid var(--color-ink);
+  border-radius: 0.5em;
+}
+
+.resultBar.resultB {
+  margin-left: 0.25em;
+  background-color: var(--color-ink);
+}
+
+/* 排名：Oswald 细体 + 大字距 */
+.resultRank {
+  margin-top: calc(var(--vmin, 1vmin) * 6);
+  color: var(--color-ink);
+  font-family: var(--font-oswald);
+  font-size: 1.5em;
+  letter-spacing: 0.2em;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* 窄屏：缩小盘面直径，保证 7 行与排名都在视口内 */
+@media (max-width: 640px) {
+  .resultDistribution {
+    width: 7.5em;
+  }
+
+  .resultRank {
+    margin-top: 4vmin;
+    font-size: 1.25em;
+  }
+}
